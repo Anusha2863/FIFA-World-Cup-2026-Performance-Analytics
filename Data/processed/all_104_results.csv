@@ -1,0 +1,105 @@
+row,date,stage,team1,team2,team1_goals,team2_goals,extra_time,team1_pens,team2_pens,attendance
+1,2026-06-11,Group,Mexico,South Africa,2,0,no,,,80824
+2,2026-06-11,Group,South Korea,Czech Republic,2,1,no,,,44985
+3,2026-06-12,Group,Canada,Bosnia & Herzegovina,1,1,no,,,43002
+4,2026-06-12,Group,USA,Paraguay,4,1,no,,,70492
+5,2026-06-13,Group,Qatar,Switzerland,1,1,no,,,67966
+6,2026-06-13,Group,Brazil,Morocco,1,1,no,,,80663
+7,2026-06-13,Group,Haiti,Scotland,0,1,no,,,64146
+8,2026-06-13,Group,Australia,Turkey,2,0,no,,,52497
+9,2026-06-14,Group,Germany,Curaçao,7,1,no,,,68021
+10,2026-06-14,Group,Netherlands,Japan,2,2,no,,,69285
+11,2026-06-14,Group,Ivory Coast,Ecuador,1,0,no,,,68274
+12,2026-06-14,Group,Sweden,Tunisia,5,1,no,,,50987
+13,2026-06-15,Group,Spain,Cape Verde,0,0,no,,,67640
+14,2026-06-15,Group,Belgium,Egypt,1,1,no,,,66775
+15,2026-06-15,Group,Saudi Arabia,Uruguay,1,1,no,,,62764
+16,2026-06-15,Group,Iran,New Zealand,2,2,no,,,70108
+17,2026-06-16,Group,France,Senegal,3,1,no,,,80545
+18,2026-06-16,Group,Iraq,Norway,1,4,no,,,63106
+19,2026-06-16,Group,Argentina,Algeria,3,0,no,,,69045
+20,2026-06-16,Group,Austria,Jordan,3,1,no,,,68527
+21,2026-06-17,Group,Portugal,DR Congo,1,1,no,,,68777
+22,2026-06-17,Group,England,Croatia,4,2,no,,,70389
+23,2026-06-17,Group,Ghana,Panama,1,0,no,,,42942
+24,2026-06-17,Group,Uzbekistan,Colombia,1,3,no,,,80824
+25,2026-06-18,Group,Czech Republic,South Africa,1,1,no,,,67442
+26,2026-06-18,Group,Switzerland,Bosnia & Herzegovina,4,1,no,,,70026
+27,2026-06-18,Group,Canada,Qatar,6,0,no,,,52497
+28,2026-06-18,Group,Mexico,South Korea,1,0,no,,,45522
+29,2026-06-19,Group,USA,Australia,2,0,no,,,66925
+30,2026-06-19,Group,Scotland,Morocco,0,1,no,,,64146
+31,2026-06-19,Group,Brazil,Haiti,3,0,no,,,68324
+32,2026-06-19,Group,Turkey,Paraguay,0,1,no,,,68827
+33,2026-06-20,Group,Netherlands,Sweden,5,1,no,,,68777
+34,2026-06-20,Group,Germany,Ivory Coast,2,1,no,,,43036
+35,2026-06-20,Group,Ecuador,Curaçao,0,0,no,,,68598
+36,2026-06-20,Group,Tunisia,Japan,0,4,no,,,51243
+37,2026-06-21,Group,Spain,Saudi Arabia,4,0,no,,,68239
+38,2026-06-21,Group,Belgium,Iran,0,0,no,,,70317
+39,2026-06-21,Group,Uruguay,Cape Verde,2,2,no,,,64003
+40,2026-06-21,Group,New Zealand,Egypt,1,3,no,,,52497
+41,2026-06-22,Group,Argentina,Austria,2,0,no,,,70649
+42,2026-06-22,Group,France,Iraq,3,0,no,,,68324
+43,2026-06-22,Group,Norway,Senegal,3,2,no,,,80663
+44,2026-06-22,Group,Jordan,Algeria,1,2,no,,,68371
+45,2026-06-23,Group,Portugal,Uzbekistan,5,0,no,,,68777
+46,2026-06-23,Group,England,Ghana,0,0,no,,,63983
+47,2026-06-23,Group,Panama,Croatia,0,1,no,,,43036
+48,2026-06-23,Group,Colombia,DR Congo,1,0,no,,,45358
+49,2026-06-24,Group,Bosnia & Herzegovina,Qatar,3,1,no,,,66925
+50,2026-06-24,Group,Switzerland,Canada,2,1,no,,,52497
+51,2026-06-24,Group,Morocco,Haiti,4,2,no,,,68239
+52,2026-06-24,Group,Scotland,Brazil,0,3,no,,,64478
+53,2026-06-24,Group,South Africa,South Korea,1,0,no,,,51243
+54,2026-06-24,Group,Czech Republic,Mexico,0,3,no,,,80824
+55,2026-06-25,Group,Curaçao,Ivory Coast,0,2,no,,,68324
+56,2026-06-25,Group,Ecuador,Germany,2,1,no,,,80663
+57,2026-06-25,Group,Tunisia,Netherlands,1,3,no,,,68391
+58,2026-06-25,Group,Japan,Sweden,1,1,no,,,70137
+59,2026-06-25,Group,Paraguay,Australia,0,0,no,,,68827
+60,2026-06-25,Group,Turkey,USA,3,2,no,,,70492
+61,2026-06-26,Group,Senegal,Iraq,5,0,no,,,43036
+62,2026-06-26,Group,Norway,France,1,4,no,,,64146
+63,2026-06-26,Group,Uruguay,Spain,0,1,no,,,45065
+64,2026-06-26,Group,Cape Verde,Saudi Arabia,0,0,no,,,68278
+65,2026-06-26,Group,New Zealand,Belgium,1,5,no,,,52497
+66,2026-06-26,Group,Egypt,Iran,1,1,no,,,66925
+67,2026-06-27,Group,Panama,England,0,2,no,,,80663
+68,2026-06-27,Group,Croatia,Ghana,2,1,no,,,68324
+69,2026-06-27,Group,DR Congo,Uzbekistan,3,1,no,,,68239
+70,2026-06-27,Group,Colombia,Portugal,0,0,no,,,64478
+71,2026-06-27,Group,Algeria,Austria,3,3,no,,,69045
+72,2026-06-27,Group,Jordan,Argentina,1,3,no,,,70649
+73,2026-06-28,Round of 32,South Africa,Canada,0,1,no,,,69237
+74,2026-06-29,Round of 32,Brazil,Japan,2,1,no,,,68777
+75,2026-06-29,Round of 32,Germany,Paraguay,1,1,yes,3,4,63945
+76,2026-06-29,Round of 32,Netherlands,Morocco,1,1,yes,2,3,51243
+77,2026-06-30,Round of 32,Ivory Coast,Norway,1,2,no,,,69665
+78,2026-06-30,Round of 32,France,Sweden,3,0,no,,,80663
+79,2026-06-30,Round of 32,Mexico,Ecuador,2,0,no,,,80824
+80,2026-07-01,Round of 32,England,DR Congo,2,1,no,,,68239
+81,2026-07-01,Round of 32,Belgium,Senegal,3,2,yes,,,66925
+82,2026-07-01,Round of 32,USA,Bosnia & Herzegovina,2,0,no,,,68827
+83,2026-07-02,Round of 32,Spain,Austria,3,0,no,,,70492
+84,2026-07-02,Round of 32,Portugal,Croatia,2,1,no,,,43036
+85,2026-07-02,Round of 32,Switzerland,Algeria,2,0,no,,,52497
+86,2026-07-03,Round of 32,Australia,Egypt,1,1,yes,2,4,70244
+87,2026-07-03,Round of 32,Argentina,Cape Verde,3,2,yes,,,64478
+88,2026-07-03,Round of 32,Colombia,Ghana,1,0,no,,,69045
+89,2026-07-04,Round of 16,Canada,Morocco,0,3,no,,,68777
+90,2026-07-04,Round of 16,Paraguay,France,0,1,no,,,68324
+91,2026-07-05,Round of 16,Brazil,Norway,1,2,no,,,80663
+92,2026-07-05,Round of 16,Mexico,England,2,3,no,,,80824
+93,2026-07-06,Round of 16,Portugal,Spain,0,1,no,,,70649
+94,2026-07-06,Round of 16,USA,Belgium,1,4,no,,,66925
+95,2026-07-07,Round of 16,Argentina,Egypt,3,2,no,,,68239
+96,2026-07-07,Round of 16,Switzerland,Colombia,0,0,yes,4,3,52497
+97,2026-07-09,Quarter-final,France,Morocco,2,0,no,,,63811
+98,2026-07-10,Quarter-final,Spain,Belgium,2,1,no,,,70492
+99,2026-07-11,Quarter-final,Norway,England,1,2,yes,,,64478
+100,2026-07-11,Quarter-final,Argentina,Switzerland,3,1,yes,,,69045
+101,2026-07-14,Semi-final,France,Spain,0,2,no,,,70176
+102,2026-07-15,Semi-final,England,Argentina,1,2,no,,,68239
+103,2026-07-18,Third place,France,England,4,6,no,,,64478
+104,2026-07-19,Final,Spain,Argentina,1,0,yes,,,80663
